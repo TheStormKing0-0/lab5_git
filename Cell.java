@@ -128,6 +128,8 @@ public class Cell {
         return _units.remove(unit);
     }
 
+    // 1 комит в С
+    // ---------------------------- Работа со слушателями ---------------------------------
     public void addCellListener(CellListener el) { _listeners.add(el); }
 
     public void removeCellListener(CellListener el) { _listeners.remove(el); }
