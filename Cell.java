@@ -162,4 +162,9 @@ public class Cell {
     public boolean equals(Cell cell) {
         return cell == this;
     }
+
+    //4 комит в B
+    public String sayHello() {
+        return "Hi";
+    }
 }
