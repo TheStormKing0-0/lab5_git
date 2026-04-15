@@ -108,6 +108,8 @@ public class Cell {
         return mines;
     }
 
+    //2 комит в С
+    //Проверка есть ли на клетке юниты
     public boolean isEmpty() {
         return _units.isEmpty();
     }
