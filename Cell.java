@@ -114,6 +114,8 @@ public class Cell {
         return _units.isEmpty();
     }
 
+    //3 комит в С
+    //Положить юнита в клетку
     public boolean putUnit(Unit unit) {
         if (unit == null) return false;
 
