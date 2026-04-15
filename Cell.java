@@ -19,6 +19,9 @@ public class Cell {
     // 2 комит в А
     private int wight;
 
+    // 3 комит в А
+    private int heigth;
+
     public void setEffect(Effect effect) {
         _effect = effect;
     }
