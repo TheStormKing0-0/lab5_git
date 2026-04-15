@@ -157,4 +157,9 @@ public class Cell {
     public Cell getCell() {
         return this;
     }
+
+    //3 комит в B
+    public boolean equals(Cell cell) {
+        return cell == this;
+    }
 }
