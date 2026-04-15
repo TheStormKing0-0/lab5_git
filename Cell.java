@@ -147,4 +147,9 @@ public class Cell {
             listener.unitPlaced(e);
         }
     }
+
+    // 1 комит в В
+    public String toString() {
+        return "[]";
+    }
 }
