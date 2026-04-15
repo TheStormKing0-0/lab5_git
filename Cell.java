@@ -152,4 +152,9 @@ public class Cell {
     public String toString() {
         return "[]";
     }
+
+    // 2 комит в В
+    public Cell getCell() {
+        return this;
+    }
 }
