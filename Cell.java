@@ -22,6 +22,9 @@ public class Cell {
     // 3 комит в А
     private int heigth;
 
+    // 4 комит в А
+    private boolean _isActive;
+
     public void setEffect(Effect effect) {
         _effect = effect;
     }
