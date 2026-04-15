@@ -125,6 +125,8 @@ public class Cell {
         return _units.add(unit);
     }
     
+    //4 комит в C
+    //Извлечь юнита
     public boolean extractUnit(Unit unit) {
         if (unit == null) return false;
 
