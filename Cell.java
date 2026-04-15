@@ -16,6 +16,9 @@ public class Cell {
     // 1 комит в А
     private Color _cellColor;
 
+    // 2 комит в А
+    private int wight;
+
     public void setEffect(Effect effect) {
         _effect = effect;
     }
